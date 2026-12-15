@@ -1,5 +1,5 @@
 {
-  "name": "magpie-agent-best-agent",
+  "name": "best-agent-magpie",
   "version": "0.1.1",
   "description": "Best Agent as a magpie agent: pick any magpie model on the Agents page and restore your previous provider on disconnect",
   "type": "module",

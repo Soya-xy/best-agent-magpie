@@ -1,4 +1,4 @@
-# magpie-agent-best-agent
+# best-agent-magpie
 
 [Magpie](https://github.com/yetone/magpie) Agent plugin for **Best Agent** (`best-agent`).
 
@@ -17,13 +17,13 @@ Adds **Best Agent** to Magpie's Agents page and CLI (`magpie ls`, `magpie best-a
 ### From local directory
 
 ```bash
-magpie plugin add /Users/soya/Desktop/git/magpie-agent-best-agent
+magpie plugin add best-agent-magpie
 ```
 
 If `magpie` is not on your `PATH` on macOS:
 
 ```bash
-/Applications/magpie.app/Contents/MacOS/magpie plugin add /Users/soya/Desktop/git/magpie-agent-best-agent
+/Applications/magpie.app/Contents/MacOS/magpie plugin add best-agent-magpie
 ```
 
 ### Usage
