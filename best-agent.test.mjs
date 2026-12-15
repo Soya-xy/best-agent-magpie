@@ -31,8 +31,8 @@ test("declares Best Agent metadata and paths", () => {
   assert.equal(agent.model, "model")
   assert.equal(agent.prefix, "")
   assert.equal(agent.effort, true)
-  assert.deepEqual(agent.ua, ["best-agent"])
-  assert.deepEqual(agent.library, { skills: "~/.agents/skills" })
+  assert.equal(agent.ua, undefined)
+  assert.equal(agent.library, undefined)
   assert.match(agent.icon, /^data:image\/svg\+xml;base64,/)
 })
 

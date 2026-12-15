@@ -9,7 +9,7 @@ Adds **Best Agent** to Magpie's Agents page and CLI (`magpie ls`, `magpie best-a
 - Manages `~/.best-agent/provider.json` with Magpie's local OpenAI-compatible gateway (`baseURL`, `apiKey`, `kind: "openai"`, `providerId: "magpie"`, `compatibilityMode: "compatible"`).
 - Safely clears conflicting OAuth/provider fields (`credentialRef`, `keychainRef`, `transportProfile`, `accountId`, `reasoningEffort`, `maxPromptTokens`) while connected, and relies on Magpie's stash to restore them verbatim on disconnect.
 - Syncs selected model's `contextWindowTokens` and `maxOutputTokens` when known.
-- Enables Magpie's `effort` control and Library skills directory (`~/.agents/skills`).
+- Enables Magpie's gateway-level `effort` control.
 - Displays Best Agent's own non-Magpie model in the picker via `own()`.
 
 ## Installation
