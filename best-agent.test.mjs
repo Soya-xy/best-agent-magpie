@@ -1,4 +1,5 @@
 import assert from "node:assert/strict"
+import { readFileSync } from "node:fs"
 import test from "node:test"
 import { agent, connect, own } from "./best-agent.agent.js"
 
@@ -173,4 +174,15 @@ test("own lists Best Agent's non-Magpie model with vendor and hides Magpie-wired
   )
 
   assert.deepEqual(own({ config: {}, model: "" }), [])
+})
+
+test("icon.svg avoids WebKit SVG blur filters and matches inlined Data URIs", () => {
+  const svg = readFileSync(new URL("./icon.svg", import.meta.url), "utf8").trim()
+  const pkg = JSON.parse(readFileSync(new URL("./package.json", import.meta.url), "utf8"))
+  const expectedUri = `data:image/svg+xml;base64,${Buffer.from(svg, "utf8").toString("base64")}`
+
+  assert.doesNotMatch(svg, /<filter\b|<feGaussianBlur\b/)
+  assert.doesNotMatch(svg, /<text\b/)
+  assert.equal(pkg.magpie.icon, expectedUri)
+  assert.equal(agent.icon, expectedUri)
 })
